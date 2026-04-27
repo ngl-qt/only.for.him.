@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday My Love</title>
+  <style>
+     * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1e0533, #2a0b47, #4b1d6e);
+      color: #fff;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+    .container {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 15px;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+    h1 {
+      font-size: clamp(2.6rem, 9vw, 5.5rem);
+      font-weight: 800;
+      margin-bottom: 0.2em;
+      background: linear-gradient(90deg, #ff6ec7, #feca57, #ffcc33);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-shadow: 0 0 30px rgba(255, 110, 199, 0.6);
+    }
+    .main-message {
+      max-width: 90%;
+      font-size: clamp(1.25rem, 4.5vw, 1.9rem);
+      line-height: 1.55;
+      margin: 0.8em 0 1.5em;
+      opacity: 0.95;
+    }
+    .highlight {
+      color: #ffdd57;
+      font-weight: 600;
+    }
+    .heart {
+      color: #ff3366;
+      font-size: 1.4em;
+      margin: 0 6px;
+    }
+    .signature {
+      margin-top: 2.5rem;
+      font-size: clamp(1.3rem, 5vw, 2rem);
+      font-style: italic;
+      opacity: 0.92;
+    }
+    .small-note {
+      margin-top: 3rem;
+      font-size: 0.95rem;
+      opacity: 0.7;
+      max-width: 320px;
+    }
+
+    /* Floating Hearts - Improved */
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+    .heart-float {
+      position: absolute;
+      font-size: 1.35rem;
+      color: rgba(255, 51, 102, 0.8);
+      animation: floatUp linear forwards;
+      user-select: none;
+      text-shadow: 0 0 8px rgba(255, 51, 102, 0.5);
+    }
+    @keyframes floatUp {
+      0% {
+        transform: translateY(100vh) scale(0.5) rotate(0deg);
+        opacity: 0;
+      }
+      20% { opacity: 0.85; }
+      80% { opacity: 0.85; }
+      100% {
+        transform: translateY(-180px) scale(1.1) rotate(30deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<!-- Background Music -->
+<audio id="bg-music" controls loop preload="auto" playsinline>
+  <source src="https://www.dropbox.com/scl/fi/t7hv2mgplnx9ugxdczu6y/Voice-011.m4a?raw=1" type="audio/mp4">
+</audio>
+<div class="container">
+  <h1> Happy Birthday <br>
+       My Love <br>
+       My Everything </h1>
+   
+   <div class="main-message">
+ Welcome to Sweet Sixteen Mohatarm 🎀<br><br>
+Aj ka din sirf aapka nhi, mera bhi h… aj ka din wo din h jab duniya ko sabse special insaan mila or mujhe meri zindagi ka sabse pyara hissa mila 💝<br><br>
+🎂 Happy Birthday <span style="color:#ff99cc; font-weight:600;">Mera Shohar ji</span> 💗<br>
+Shyd shabd bhi kam pad jaye aapke liye jo mai feel karti hu wo explain karne k liye.. mgr mai ek try to kar hi sakti hu q ki aap deserve karte h har ek pyar bhara lafz, har ek khushi or duniya ki saari achhi chize ✨<br><br>
+Aap meri zindagi me aaye or sab kuch change ho gye… <br>
+Pehle zindagi bht bekar thi.. depression, stress, overthinking, study problem, family problem mera picha chor hi nhi rhe the.. mujhe to lagta tha meri khushi hamesha k liye gyb ho gyi h, fir Allah ne as a gift mere paas Aapko bhej diya or yahi h meri zindagi ka sabse anmol gift jo mujhe fir se hasne or khush rehne sikhaya h.. <br>
+Aapke entry hone k baad meri zindagi “bekar” se <span class="heart">beautiful</span> ban gyi 💞 <br>
+Ab har subah aapki yaad k sath start hoti h or har raat aapki fiqr k sath khatm hoti h 🌙<br><br>
+Mai honestly bolu to… Aap sirf mere partner nhi, aap meri adat h, meri comfort h, meri smile h or kabhi kabhi meri weakness bhi <br>
+Aapke bina ek pal bhi adhoora lagta h <br>
+Jese dil dhadak rha ho but usme rhythm missing ho <br><br>
+Aj k din mai sirf itna kehna chahti hu <span class="heart">Thank you sooo much</span> 💝<br>
+Mujhe itna pyar dene ke liye, mujhe samjhne ke liye, mere har mood ko pyar se handle karne k liye, mera care karne k liye, mujhe itna jhelne k liye or hamesha mere sath loyal rehne k liye 🤍 <br><br>
+Mai promise kar rhi hu… <br>
+Chahe future kesa bhi ho, inshallah mai hamesha aapke sath rhungi har situation me, har khushi me, har dukh me or har struggle me 💞 <br><br>
+Mai aapke sath apni puri zindagi imagine karti hu… <br>
+Shadi, ek chota sa ghar, aap or mai or hamari cute si duniya <br>
+Or haa sath me ek chota sa family bhi 💗<br><br>
+Agar sach bolna chahu to... aapka chehra chand se bhi zyada haseen h jese hamesha noor chamakta rehta h.. kya pata wo chand bhi sharma jata ho aapko dekhke, pata nhi aap sheeshe me khud ko kese dekhte h! aapko pata h? shyd sharab k nashe me bhi wo baat nhi h jo mai mehsoos karti hu aapki nasheeli aakho me kho kr.. agar mera mood off ho to aapki shehad jesi meethi baate hi kafi h mera mood thik karne k liye.. aapka naam mere dil me ese basa h jese sitaro me chand chamakta h 🌙<br><br>
+Aapke bina meri zindagi black and white h or agar aap rhe to wo <span class="highlight">colorful</span> h.. jab aap pyar se baate krte h or jab kehte h na "I love you", "Begum ji", "Jaanu", "Aap" etc tab bht pyari si feeling hoti h.. aapki wjh se mai fir se has rhi hu, fir se mai khush rehne lagi hu, aapke msgs aate hi muskurane lagti hu, aapke bare me sochke kahi bhi kabhi bhi muskurane lagti hu 💗 <br>
+Agr pyar ko koi chehra diya jaye to wo sirf <span class="heart">AAP</span> h... 💞<br>
+Aap mere liye bas ek insaan nhi, aap meri puri <span class="highlight">Duniya</span> h 🌍<br>
+Meri black and white zindagi me ek pyara sa <span class="highlight">Gulaab</span> h aap 🌹<br><br>
+Aj k din mai dua karti hu... <br>
+Aapki life hamesha khushiyo se bhari rhe, aapka har sapna pura ho, aap hamesha smile karte rhiye or hamesha sirf mere hi rhiye zindagi k akhri pal tak or uske baad bhi 💖<br><br>
+Aapke bare me likhna shuru karu to wo kabhi khatm hi nhi hoga.. ek do kitabe ban jayengi mgr fir bhi baat khatm nhi hogi, itne hi khaas insaan h Aap 💗<br><br>
+Happy Birthday once again, <span class="heart">Mera Rasgulla</span> 💝<br>
+<span class="highlight">I Love You Soo Sooo Much</span> 😘<br>
+Tension na lijiye mai aapki hu or hamesha sirf aapki hi rhungi, mai aapse ese hi bht saara pyar karti rhungi, bht zyada care krungi, aapki saari baate manungi, mera itna hi pagalpan rhega aapke liye hamesha, bas mujhe aapka sath chahiye 
+  <div class="signature">Forever yours,
+    <span style="color:#ff99cc; font-weight:600;">Aapki Begum 💗</span>
+  </div>
+  <div class="small-note">
+             (baad me man kiya to fir se khol lijiyega)
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script>
+    // Autoplay fix for music
+    document.addEventListener('click', function () {
+        const audio = document.getElementById('bg-music');
+        if (audio.paused) audio.play();
+    }, { once: true });
+
+    // Floating Hearts (Sundor + Balanced)
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.className = 'heart-float';
+      const heartsArray = ['❤️','💗','💕','💞','💓'];
+      heart.innerHTML = heartsArray[Math.floor(Math.random() * heartsArray.length)];
+      
+      heart.style.left = Math.random() * 100 + 'vw';
+      const duration = Math.random() * 12 + 17;
+      heart.style.animationDuration = duration + 's';
+      heart.style.animationDelay = Math.random() * 6 + 's';
+      heart.style.opacity = Math.random() * 0.4 + 0.55;
+
+      document.getElementById('hearts').appendChild(heart);
+      setTimeout(() => heart.remove(), duration * 1000 + 2000);
+    }
+
+    // Medium Confetti (Balanced)
+    function startConfetti() {
+      // Light initial burst
+      confetti({
+        particleCount: 50,
+        spread: 70,
+        origin: { y: 0.6 }
+      });
+
+      // Continuous medium confetti
+      setInterval(() => {
+        confetti({
+          particleCount: 5,
+          angle: 60 + Math.random() * 60,
+          spread: 50,
+          origin: { x: Math.random(), y: Math.random() * 0.7 },
+          colors: ['#ff6ec7', '#ff99cc', '#feca57', '#ff3366']
+        });
+      }, 700);
+    }
+
+    // Page Load
+    window.addEventListener('load', () => {
+      // Hearts
+      setInterval(createHeart, 520);
+      for(let i = 0; i < 15; i++) {
+        setTimeout(createHeart, i * 80);
+      }
+
+      startConfetti();
+});
+function startMusic() {
+  const audio = document.getElementById('bg-music');
+  audio.volume = 1;
+
+  audio.muted = false; // important
+  audio.play().then(() => {
+    console.log("Playing...");
+  }).catch((e) => {
+    console.log("Error:", e);
+  });
+}
+
+window.addEventListener('load', () => {
+  document.body.addEventListener('click', startMusic, { once: true });
+  document.addEventListener('touchstart', startMusic, { once: true });
+});
+</script>
+
+</body>
+</html>
